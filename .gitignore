@@ -1,0 +1,10 @@
+.venv
+Include
+Lib
+Scripts
+share
+pyvenv.cfg
+__pycache__/
+*.pyc
+.DS_Store
+.env
